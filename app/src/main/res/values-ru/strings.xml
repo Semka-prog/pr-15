@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Медитация</string>
+
+    <!-- Login -->
+    <string name="login_welcome">Добро пожаловать</string>
+    <string name="login_subtitle">Войдите, чтобы продолжить</string>
+    <string name="email_hint">Эл. почта</string>
+    <string name="password_hint">Пароль</string>
+    <string name="sign_in">Войти</string>
+    <string name="no_account">Нет аккаунта? Зарегистрируйтесь</string>
+    <string name="fill_fields">Заполните поля Email и Пароль</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Доброе утро! 👋</string>
+    <string name="home_subtitle">Хорошего дня</string>
+    <string name="daily_meditation">Ежедневная медитация</string>
+    <string name="meditation_card_title">Утренний покой</string>
+    <string name="minutes">10 мин</string>
+    <string name="start_now">Начать</string>
+    <string name="how_do_you_feel">Как вы себя чувствуете?</string>
+    <string name="anxious">Тревожно</string>
+    <string name="happy">Радостно</string>
+    <string name="sad">Грустно</string>
+    <string name="angry">Злобно</string>
+    <string name="worried">Беспокойно</string>
+    <string name="calm">Спокойно</string>
+    <string name="you_feel">Вы чувствуете: </string>
+    <string name="lang_button">EN</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_meditate">Медитация</string>
+    <string name="nav_profile">Профиль</string>
+
+    <!-- Meditation -->
+    <string name="meditation_title">Утренняя медитация</string>
+    <string name="meditation_desc">Начните день с умиротворённой 10-минутной медитации, которая поможет очистить мысли и наполнить дух энергией. Сосредоточьтесь на дыхании и отпустите все заботы.</string>
+    <string name="meditation_duration">10 минут</string>
+    <string name="meditation_level">Начинающий</string>
+    <string name="play">▶  Воспроизвести</string>
+    <string name="back">← Назад</string>
+    <string name="favorite_add">♡  В избранное</string>
+    <string name="favorite_remove">♥  Убрать из избранного</string>
+    <string name="added_to_favorites">Добавлено в избранное!</string>
+    <string name="removed_from_favorites">Убрано из избранного</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Мой профиль</string>
+    <string name="profile_name">Алекс Джонсон</string>
+    <string name="profile_email">alex@example.com</string>
+    <string name="sessions_count">47</string>
+    <string name="sessions_label">Сессий</string>
+    <string name="minutes_total">470</string>
+    <string name="minutes_total_label">Минут</string>
+    <string name="streak">12</string>
+    <string name="streak_label">Дней подряд</string>
+    <string name="change_language">🌐  Сменить язык</string>
+    <string name="language_changed">Язык изменён</string>
+</resources>

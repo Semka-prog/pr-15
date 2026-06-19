@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Meditatio</string>
+
+    <!-- Login -->
+    <string name="login_welcome">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="no_account">Don\'t have an account? Sign Up</string>
+    <string name="fill_fields">Please fill in Email and Password</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Good Morning! 👋</string>
+    <string name="home_subtitle">Have a great day</string>
+    <string name="daily_meditation">Daily Meditation</string>
+    <string name="meditation_card_title">Morning Calm</string>
+    <string name="minutes">10 min</string>
+    <string name="start_now">Start Now</string>
+    <string name="how_do_you_feel">How do you feel today?</string>
+    <string name="anxious">Anxious</string>
+    <string name="happy">Happy</string>
+    <string name="sad">Sad</string>
+    <string name="angry">Angry</string>
+    <string name="worried">Worried</string>
+    <string name="calm">Calm</string>
+    <string name="you_feel">You feel: </string>
+    <string name="lang_button">RU</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_meditate">Meditate</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Meditation -->
+    <string name="meditation_title">Morning Meditation</string>
+    <string name="meditation_desc">Begin your day with a peaceful 10-minute meditation session designed to clear your mind and energize your spirit. Focus on your breathing and let go of all worries.</string>
+    <string name="meditation_duration">10 minutes</string>
+    <string name="meditation_level">Beginner</string>
+    <string name="play">▶  Play</string>
+    <string name="back">← Back</string>
+    <string name="favorite_add">♡  Add to Favorites</string>
+    <string name="favorite_remove">♥  Remove from Favorites</string>
+    <string name="added_to_favorites">Added to favorites!</string>
+    <string name="removed_from_favorites">Removed from favorites</string>
+
+    <!-- Profile -->
+    <string name="profile_title">My Profile</string>
+    <string name="profile_name">Alex Johnson</string>
+    <string name="profile_email">alex@example.com</string>
+    <string name="sessions_count">47</string>
+    <string name="sessions_label">Sessions</string>
+    <string name="minutes_total">470</string>
+    <string name="minutes_total_label">Minutes</string>
+    <string name="streak">12</string>
+    <string name="streak_label">Day Streak</string>
+    <string name="change_language">🌐  Change Language</string>
+    <string name="language_changed">Language changed</string>
+</resources>
